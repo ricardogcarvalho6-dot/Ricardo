@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cadastro.css">
+    <title>Cadastro de Cliente</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Cadastro de Cliente</h2>
+        <form id="cadastroCliente">
+            <label for="nome">Nome:</label>
+            <input type="text"
+                   name="nome"
+                   id="nome"
+                   placeholder="Digite seu nome">
+            <label for="email">Email:</label>
+            <input type="email"
+                   name="email"
+                   id="email"
+                   placeholder="Digite seu email">
+            <label for="senha">Senha:</label>
+            <input type="password"
+                   name="senha"
+                   id="senha"
+                   placeholder="Digite sua senha">
+            <input type="submit" value="Cadastrar">
+        </form>
+        <div id="respostaCliente"></div>
+    </div>
+    <script src="scriptCadastro.js"></script>
+</body>
+</html>
